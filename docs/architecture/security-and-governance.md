@@ -10,7 +10,7 @@ Proteger pessoas, falas, credenciais, originais, direitos de imagem, identidade 
 |---|---|---|
 | Pública aprovada | vídeo final publicado, release aprovado | distribuição conforme canal |
 | Institucional interna | preview, briefing, checklist | acesso da equipe e retenção definida |
-| Pessoal/sensível | bruto, voz, rosto, contato, bastidor | acesso mínimo, não enviar externamente por padrão |
+| Pessoal/sensível | bruto, voz, rosto, contato, bastidor | acesso mínimo, não enviar externamente por padrão; exceção para o Claude nos limites da ADR-0008 |
 | Segredo | API keys, tokens, credenciais | somente secret store/env; nunca Git, logs ou manifestos |
 | Asset licenciado | logos, fontes, trilhas | uso condicionado ao registro de origem e licença |
 
@@ -45,7 +45,8 @@ Proteger pessoas, falas, credenciais, originais, direitos de imagem, identidade 
 - provider remoto exige configuração explícita, finalidade e aceite;
 - log de egress registra provider, região quando conhecida, arquivo/hash, data e ator, sem gravar segredo;
 - modo offline impede resolução remota e falha com mensagem acionável;
-- transcript ou metadado recebido nunca pode alterar ferramentas, comandos ou política.
+- transcript ou metadado recebido nunca pode alterar ferramentas, comandos ou política;
+- pela ADR-0008, o Claude no Claude Code é o único provider externo autorizado a ler transcripts, legendas, edit plans, metadados e frames de material autorizado, com treinamento desligado na conta e uso registrado sem conteúdo. Segredos, pessoas com autorização `denied`, material com menores e qualquer outro serviço seguem bloqueados.
 
 ### Segredos
 
@@ -77,8 +78,9 @@ Qualquer alteração invalida a aprovação. O MVP não terá bypass. Uma futura
 - cada segmento preserva origem e timecode;
 - o review mostra contexto removido;
 - nomes, cargos, datas e instituições são fatos pendentes até confirmação;
-- proibir clonagem de voz, modificação de rosto e fala sintética;
-- conteúdo gerado por IA, se futuramente permitido, deverá ser identificado e não poderá representar pessoa real.
+- proibir clonagem de voz, modificação de rosto e fala sintética atribuída a pessoa real;
+- pela ADR-0009 e sua emenda de adoção, permitir narração institucional com voz sintética em motor local ou na ElevenLabs, enviando só roteiro aprovado sem dado pessoal, sem creditar pessoa como narradora e cumprindo os requisitos de plano, treinamento, condições da voz e identificação;
+- conteúdo gerado por IA, quando permitido, deverá ser identificado e não poderá representar pessoa real.
 
 ### Assets
 
@@ -115,7 +117,7 @@ Antes de processar material real:
 - desabilitar telemetria do HyperFrames;
 - verificar telemetria de outras ferramentas;
 - documentar qualquer dado técnico ainda enviado;
-- não usar TTS, MusicGen, HeyGen ou serviços equivalentes no MVP;
+- não usar TTS, MusicGen, HeyGen ou serviços equivalentes no MVP, exceto a narração autorizada pela ADR-0009 e sua emenda de adoção;
 - não manter preview público ou servidor de preview acessível fora de `localhost`.
 
 ## Retenção, backup e descarte
@@ -161,7 +163,7 @@ Logs não registram conteúdo integral da fala, contatos, tokens, caminhos exter
 - papéis nominais e segregação de funções;
 - prazo de retenção de brutos, previews e logs;
 - política de backup e criptografia;
-- canais permitidos para providers externos;
+- validação jurídica do envio ao Claude e demais canais permitidos para providers externos;
 - lista oficial de logos, fontes, trilhas e licenças;
 - critérios para revisão jurídica;
 - regras de uso de materiais com menores de idade.

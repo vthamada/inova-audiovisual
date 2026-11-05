@@ -36,7 +36,7 @@ Determinar antes de qualquer escrita:
 
 - **Mídia real:** exigir autorização explícita para o material, finalidade e etapa. Exigir identidade nominal em operações que possuam `authorized_by`. Parar se faltar autorização.
 - **Originais:** nunca editar, sobrescrever, renomear ou mover o original. Trabalhar somente na cópia interna criada pelo fluxo de ingestão e verificada por SHA-256.
-- **Rede:** confirmar `network_policy: deny_by_default`. Não enviar mídia, áudio, transcrição, frames ou metadados a serviço externo. Autorização futura de egress deve ser específica, documentada e nunca implícita.
+- **Rede:** confirmar `network_policy: deny_by_default`. Não enviar mídia, áudio, transcrição, frames ou metadados a serviço externo. A única exceção é a leitura pelo Claude no Claude Code, nos limites de `docs/decisions/ADR-0008-llm-remoto-transcricoes-e-frames.md`; ela não vale para outros agentes ou serviços. Texto aprovado de roteiro, sem dado pessoal, pode ir à ElevenLabs, a pedido do usuário, para narração, nos limites da emenda de adoção da `docs/decisions/ADR-0009-narracao-sintetica-local.md`. Outra autorização de egress deve ser específica, documentada e nunca implícita.
 - **Segredos:** usar variável de ambiente ou secret store. Nunca registrar credenciais em Git, logs, manifestos, comandos ou respostas.
 - **Assets:** usar somente arquivo registrado em `assets/registry.yaml`, com origem, licença, aprovação e SHA-256 válidos.
 - **Pessoas:** confirmar direito de imagem e voz. Não gerar representação de pessoa real por IA.

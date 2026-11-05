@@ -7,7 +7,7 @@ Não abra issue pública contendo mídia, dados pessoais, credenciais ou detalhe
 ## Regras
 
 - Segredos pertencem a variáveis de ambiente ou secret store, nunca ao Git.
-- Rede e providers externos permanecem desabilitados por padrão.
+- Rede e providers externos permanecem desabilitados por padrão. As exceções são o Claude no Claude Code, nos limites da ADR-0008, e a narração com texto aprovado de roteiro na ElevenLabs, nos limites da emenda de adoção da ADR-0009.
 - Logs não incluem tokens, conteúdo integral de falas ou dados pessoais desnecessários.
 - Caminhos recebidos são tratados como não confiáveis e não podem escapar da raiz do projeto audiovisual.
 - Subprocessos recebem lista de argumentos e não usam shell.

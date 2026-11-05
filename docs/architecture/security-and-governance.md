@@ -80,6 +80,7 @@ Qualquer alteração invalida a aprovação. O MVP não terá bypass. Uma futura
 - nomes, cargos, datas e instituições são fatos pendentes até confirmação;
 - proibir clonagem de voz, modificação de rosto e fala sintética atribuída a pessoa real;
 - pela ADR-0009 e sua emenda de adoção, permitir narração institucional com voz sintética em motor local ou na ElevenLabs, enviando só roteiro aprovado sem dado pessoal, sem creditar pessoa como narradora e cumprindo os requisitos de plano, treinamento, condições da voz e identificação;
+- pela ADR-0010 e sua emenda, permitir ilustração sem pessoas criada com IA, por código local ou imagem fornecida pelo usuário, com conferência de patrimônio, aprovação da marca, identificação e registro. O usuário assumiu o risco de seguir sem parecer jurídico prévio;
 - conteúdo gerado por IA, quando permitido, deverá ser identificado e não poderá representar pessoa real.
 
 ### Assets

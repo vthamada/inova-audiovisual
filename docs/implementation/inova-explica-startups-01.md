@@ -47,7 +47,7 @@ Escolhido pelo usuário em 2026-11-05. Uma startup lapida uma ideia como se lapi
 - a pedra não pode copiar o símbolo do logo nem substituí-lo, e depende de aprovação da gestão da marca;
 - manter formas planas, sem aparência de joia 3D ou propaganda de luxo;
 - evitar sugerir que basta insistir para dar certo;
-- a line art de fechamento (composição escolhida pelo usuário: Passadiço da Glória e serra) é asset pendente: precisa de desenho próprio ou autorizado, com origem, licença e fidelidade confirmadas, sem traçar fotos de terceiros nem usar vetorização automática de referências;
+- a line art de fechamento (composição escolhida pelo usuário: Passadiço da Glória e serra) é asset pendente, com candidatos nos limites da ADR-0010: precisa de desenho próprio, autorizado ou criado com IA, com origem, licença e fidelidade confirmadas, sem traçar fotos de terceiros nem usar vetorização automática de referências;
 - com esse fechamento, o vídeo chega a 60 s, no limite do canal, e a narração final precisa caber nesse tempo;
 - a frase nova e a metáfora precisam de revisão de conteúdo.
 

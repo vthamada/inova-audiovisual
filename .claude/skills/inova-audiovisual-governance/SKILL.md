@@ -39,6 +39,7 @@ Determinar antes de qualquer escrita:
 - **Rede:** confirmar `network_policy: deny_by_default`. Não enviar mídia, áudio, transcrição, frames ou metadados a serviço externo. A única exceção é a leitura pelo Claude no Claude Code, nos limites de `docs/decisions/ADR-0008-llm-remoto-transcricoes-e-frames.md`; ela não vale para outros agentes ou serviços. Texto aprovado de roteiro, sem dado pessoal, pode ir à ElevenLabs, a pedido do usuário, para narração, nos limites da emenda de adoção da `docs/decisions/ADR-0009-narracao-sintetica-local.md`. Outra autorização de egress deve ser específica, documentada e nunca implícita.
 - **Segredos:** usar variável de ambiente ou secret store. Nunca registrar credenciais em Git, logs, manifestos, comandos ou respostas.
 - **Assets:** usar somente arquivo registrado em `assets/registry.yaml`, com origem, licença, aprovação e SHA-256 válidos.
+- **Ilustração com IA:** aplicar `docs/decisions/ADR-0010-ilustracao-com-ia.md` e sua emenda. Candidato não é asset aprovado: sem registro e aprovação, não entra em render institucional.
 - **Pessoas:** confirmar direito de imagem e voz. Não gerar representação de pessoa real por IA.
 - **Estado:** permitir somente transições presentes em `ALLOWED_TRANSITIONS`. Não editar `project.yaml` para simular autorização ou aprovação.
 - **Aprovação:** não combinar `render-draft`, `approve`, `render-final` ou `mark-published`. Não permitir render final sem `approval.json` válido, decisão humana `approved` e hashes ainda íntegros.

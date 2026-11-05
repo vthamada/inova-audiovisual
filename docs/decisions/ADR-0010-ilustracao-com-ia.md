@@ -1,0 +1,125 @@
+# ADR-0010 — Ilustração institucional criada com IA
+
+- Status: Aceito, com a emenda de 2026-11-05, que prevalece sobre o restante do documento
+- Data: 2026-11-05
+- Decisores: equipe Inova Diamantina
+- Aprovação: usuário, 2026-11-05
+- Relacionados: ADR-0003, ADR-0004, ADR-0008, ADR-0009, `DESIGN.md`, `assets/registry.yaml` e `docs/architecture/security-and-governance.md`
+
+## Contexto
+
+O vídeo do Inova Explica sobre startups precisa de ilustrações sem pessoas: pedra, diamante, rede e uma line art de fechamento com a cidade. Dois estudos existem:
+
+| Estudo | Como foi feito | Situação |
+|---|---|---|
+| `passadico-serra-v2.svg`, SHA-256 `74399923aa9fa01ab721eba6b46d2586453afb33e78741d99c49e520300798d0` | Código escrito pelo Claude no Claude Code, sem imagem de entrada e sem serviço externo | Estudo interno, fora do Git |
+| Panorama de Diamantina enviado pelo usuário em 2026-11-05 | Gerado por IA; ferramenta, prompt e imagens de entrada não informados | Referência de estilo |
+
+As regras atuais não dão uma resposta única:
+
+- `DESIGN.md` admite IA em "fundos abstratos, tecnologia e ilustração conceitual sem pessoas identificáveis, desde que o uso seja aprovado". Não diz se isso inclui patrimônio real.
+- `docs/architecture/mvp-scope.md` exclui mídia sintética, exceto a narração da ADR-0009.
+- `docs/architecture/security-and-governance.md` exige que conteúdo de IA, "quando permitido", seja identificado.
+- `assets/registry.yaml` exige origem, licença e aprovação, mas não tem campos para autoria por IA.
+
+O briefing pede ilustração com cessão de direitos. Isso supõe uma pessoa autora, o que não existe neste caso.
+
+## Emenda de 2026-11-05 — decisão do usuário
+
+Ao avaliar a proposta, o usuário declarou: "Eu permito tudo, deixe isso registrado". Esta emenda registra a decisão como foi entendida, e prevalece sobre o restante do documento.
+
+**O que fica permitido:**
+
+1. **Classes A e B em peça institucional:** vetor por código e imagem gerada por serviço externo podem virar asset. O panorama enviado pelo usuário e o `passadico-serra-v2.svg` passam a ser candidatos, não assets aprovados.
+2. **Sem parecer jurídico prévio:** o parecer por escrito deixa de ser condição. O usuário decidiu seguir e assume o risco. Isso não é opinião jurídica: as perguntas de "Riscos jurídicos a validar" continuam sem resposta, e o responsável jurídico pode ser acionado a qualquer momento.
+
+**O que continua valendo, porque a decisão não tratou disso de forma específica:**
+
+- as proibições desta ADR, inclusive gerar pessoas e recriar a logo, que também são regras do `DESIGN.md`;
+- `network_policy: deny_by_default`: a Classe B cobre imagem que o usuário gera e fornece. Nenhum agente envia prompt ou arquivo a gerador de imagem sem emenda que nomeie o serviço;
+- as demais condições para virar asset: pedido, conferência de patrimônio, aprovação da marca, identificação, rastreabilidade, registro e gate de aprovação. Na Classe B, a rastreabilidade inclui ferramenta, prompt e imagens de entrada;
+- o gate do `DESIGN.md`, `approval.json` e a publicação por ação humana.
+
+Mudar qualquer item desta lista exige decisão específica. Esta emenda não aprova nenhum arquivo e não registra nada em `assets/registry.yaml`.
+
+## Decisão proposta
+
+Permitir ilustração criada com IA em peça institucional **somente** na Classe A abaixo, caso a caso, com as condições desta ADR. A contratação de ilustrador humano continua sendo a opção preferida quando houver orçamento e prazo.
+
+### Classes
+
+| Classe | O que é | Regra |
+|---|---|---|
+| **A: vetor por código** | SVG ou outro vetor gerado por código versionável, escrito por agente autorizado, executado localmente, sem imagem de entrada e sem serviço externo além do Claude nos limites da ADR-0008 | Pode virar asset, se cumprir as condições |
+| **B: imagem gerada por serviço externo** | Saída de gerador de imagem, de texto ou de imagem | Só referência interna de estilo ou direção. Uso em peça exige emenda própria a esta ADR |
+| **C: mídia de terceiros** | Foto, gravura, mapa ou obra de outra pessoa | Fora desta ADR. Segue o registro normal de licença, sem transformação por IA |
+
+### Permitido
+
+- paisagem, arquitetura, objetos e elementos abstratos, sem pessoas;
+- observar fotos e referências para entender a forma de um lugar, sem copiar o enquadramento de uma imagem específica;
+- síntese artística declarada, como reunir em uma composição elementos reais vistos de pontos diferentes.
+
+### Proibido
+
+- gerar pessoas, inclusive figuras distantes ou anônimas;
+- recriar, completar, vetorizar ou imitar a logo ou o símbolo da marca;
+- decalcar, vetorizar automaticamente ou usar foto de terceiros como entrada;
+- imitar o estilo de artista identificado;
+- inventar marco, edifício ou detalhe histórico, ou apresentar a ilustração como fotografia, documento ou registro histórico;
+- enviar material a serviço externo por causa de uma ilustração, salvo emenda específica;
+- registrar como aprovado um asset que não cumpra todas as condições abaixo.
+
+### Condições para virar asset
+
+1. **Pedido:** cada uso em peça publicada parte de pedido humano identificado, para aquela peça.
+2. **Fidelidade:** pessoa que conhece a cidade confere o patrimônio representado e registra o resultado, nominalmente. Toda síntese artística é informada a essa pessoa.
+3. **Marca:** a gestão da marca aprova o uso, depois de ver a ilustração no contexto da peça.
+4. **Direitos:** responsável jurídico confirma, por escrito, que o uso é aceitável, considerando os pontos em "Riscos jurídicos a validar".
+5. **Identificação:** a peça publicada informa que a ilustração foi criada com IA, com texto padrão a definir, e atende às regras do canal.
+6. **Rastreabilidade:** registrar ferramenta, modelo, data, ator, hashes do script e do arquivo final, e as referências observadas com seus links e licenças.
+7. **Registro:** entrada em `assets/registry.yaml` com autoria declarada como IA em `origin`, base de direitos em `license` e as restrições desta ADR em `restrictions`.
+8. **Aprovação:** o arquivo passa pela revisão humana da peça, e seu hash integra o gate de aprovação.
+
+Cumprir estas condições não abre o gate do `DESIGN.md`, que continua exigindo aprovação própria.
+
+## Riscos jurídicos a validar
+
+Estes pontos não foram validados e não devem ser lidos como orientação jurídica:
+
+- se existe proteção autoral sobre obra criada com IA, e o que a instituição pode ou não impedir que outras pessoas façam com ela;
+- se observar fotos licenciadas, como as CC BY e CC BY-SA do Wikimedia Commons, ou fotos sem licença conhecida, pode caracterizar obra derivada;
+- se usar como referência de estilo uma imagem gerada por IA, de origem não documentada, cria algum risco;
+- se a representação de bem tombado exige alguma cautela específica;
+- quais regras de identificação valem para conteúdo com IA em cada canal.
+
+Pela emenda de 2026-11-05, a falta de resposta não impede o uso, e o risco foi assumido pelo usuário.
+
+## Alternativas consideradas
+
+- **Só ilustrador humano:** é o caminho mais seguro em autoria, cessão e fidelidade. Tem custo e prazo, e continua preferido. Esta ADR não o substitui.
+- **Permitir também a Classe B:** entrega riqueza visual maior, mas envia dados a outro serviço, depende de termos variáveis, dificulta a reprodução e não gera camadas vetoriais. Fica de fora até emenda.
+- **Não permitir IA em ilustração:** é a leitura mais simples do MVP, mas contradiz a abertura do `DESIGN.md` e pode inviabilizar a peça.
+
+## Consequências
+
+Positivas: regra clara, execução local e sem novo serviço, arquivo reproduzível por script e camadas que podem ser animadas.
+
+Negativas: a Classe A entrega menos riqueza visual do que um ilustrador ou um gerador de imagem, especialmente em vegetação. As condições acrescentam revisão humana, e a dúvida jurídica pode manter os estudos internos. A identificação pode afetar a recepção do público.
+
+Esta ADR não decide se o Passadiço da Glória é um símbolo adequado. Essa pergunta segue aberta no briefing e precisa de resposta antes de qualquer uso dele.
+
+## O que muda com a aceitação
+
+- `docs/architecture/mvp-scope.md`: exceção para ilustração da Classe A;
+- `docs/architecture/security-and-governance.md`: referência às condições;
+- `DESIGN.md` (ainda não alterado): esclarecer se "ilustração conceitual" inclui patrimônio real, por decisão de quem responde pela marca;
+- `AGENTS.md`, `CLAUDE.md`, `SECURITY.md` e as skills de governança e motion: referência à ADR, com os espelhos sincronizados;
+- briefing e plano do vídeo: origem da line art e item de identificação.
+
+## Pendências
+
+- responsável pela conferência de patrimônio;
+- texto padrão de identificação;
+- avaliar se `asset-registry.schema.json` e `approval.schema.json` devem ganhar campos próprios para autoria por IA;
+- obter ferramenta, prompt e imagens de entrada do panorama, para registrar a referência.

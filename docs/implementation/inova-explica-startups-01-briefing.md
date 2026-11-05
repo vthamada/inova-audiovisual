@@ -56,7 +56,8 @@ Tempos estimados. O áudio aprovado define a duração real.
 - **Fidelidade:** confirmada por quem conhece a cidade, sem inventar elementos.
 - **Formato:** vetor com camadas separadas para serra, casas, detalhes e passarela, porque cada uma é animada em momento diferente.
 - **Vertical:** composição pensada para 9:16, com legibilidade no celular.
-- **Origem:** desenho próprio. Referências públicas servem para entender a forma, mas não para decalque. Sem vetorização automática ou recriação da logo.
+- **Origem:** desenho próprio ou criado com IA, nos limites da [ADR-0010](../decisions/ADR-0010-ilustracao-com-ia.md). Referências públicas servem para entender a forma, mas não para decalque. Sem vetorização automática ou recriação da logo.
+- **Candidatos:** a line art por código `passadico-serra-v2.svg` e o panorama gerado por IA enviado pelo usuário, nenhum deles aprovado. Na vista frontal real, a serra aparece dentro do arco.
 
 ### 3. Sistema visual
 
@@ -83,7 +84,7 @@ Licenças não conferidas e imagens não analisadas nesta etapa. Abrir a página
 | Símbolo e versões | Pendente | SVG | Fornecimento pela marca, se for usado |
 | Família tipográfica | Pendente | Arquivos e pesos | Licença para vídeo |
 | Pedra e diamante | A criar | Vetor em camadas | Cessão de direitos e aprovação da marca |
-| Line art do passadiço e serra | A criar | Vetor em camadas | Origem, licença, cessão e validação de fidelidade |
+| Line art de fechamento | Candidatos em estudo | Vetor em camadas, se possível | Validação de fidelidade, aprovação da marca, identificação de IA e registro (ADR-0010) |
 | Rede, nós e eventuais ondas | A criar ou fornecer | Vetor | Origem, licença e aprovação |
 | Safe area 9:16 e tokens de motion | Pendente | Medidas documentadas | Aprovação sobre hero frames |
 | Trilha e efeitos | Pendente | Áudio | Licença para o canal |

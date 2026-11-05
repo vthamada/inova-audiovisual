@@ -16,7 +16,7 @@ Uma startup lapida uma ideia como se lapida uma pedra. Cada teste é um corte qu
 
 ## Referência de movimento
 
-Estudo interno `estudo4c.mp4`, 60 s, sem som. SHA-256: `6129121e684cfa6c2b855a8d00900d1ac7201595907044eedeb6846e07cc33d3`.
+Estudo interno `estudo5.mp4`, 60 s, sem som, com o panorama e o slogan escrito no fechamento. SHA-256: `a0de3e398be7a8bac67dcb1f49330bfdc7a3ff966deb4c1393e4d37f093c4ef1`.
 
 - **Serve para avaliar:** história, ordem, ritmo e clareza.
 - **Não serve para avaliar:** acabamento visual, tipografia ou fidelidade da cidade.
@@ -39,7 +39,7 @@ Tempos estimados. O áudio aprovado define a duração real.
 | 39–45 s | Universidades pesquisam, governo cria condições, ambientes de inovação conectam, empresas testam e compram. | Quatro feixes chegam, com nome e função, e reacendem as faces |
 | 45–50 s | Por isso, startups importam: podem gerar soluções, empregos e oportunidades para o território. | A luz vira rede e chega à palavra DIAMANTINA |
 | 50–54 s | Startup: ideia nova, teste na prática e chance de crescer. | Três estados: bruta, em corte, lapidada |
-| 54–60 s | Diamantina: onde o passado encontra o futuro. | Serra e casario se desenham; a conexão se fecha na passarela; entra o logo oficial intacto |
+| 54–60 s | Diamantina: onde o passado encontra o futuro. | Uma paisagem de Diamantina se desenha; a rede chega à cidade; entra o logo oficial intacto |
 
 ## Para ilustração e motion
 
@@ -52,12 +52,13 @@ Tempos estimados. O áudio aprovado define a duração real.
 
 ### 2. Line art de fechamento
 
-- **Tema:** Passadiço da Glória, casas ligadas pela passarela elevada sobre a rua, com a serra ao fundo.
+- **Tema:** uma paisagem que remeta a Diamantina. O usuário escolheu o panorama gerado por IA (Catedral, palmeiras, casario e serra).
 - **Fidelidade:** confirmada por quem conhece a cidade, sem inventar elementos.
 - **Formato:** vetor com camadas separadas para serra, casas, detalhes e passarela, porque cada uma é animada em momento diferente.
 - **Vertical:** composição pensada para 9:16, com legibilidade no celular.
 - **Origem:** desenho próprio ou criado com IA, nos limites da [ADR-0010](../decisions/ADR-0010-ilustracao-com-ia.md). Referências públicas servem para entender a forma, mas não para decalque. Sem vetorização automática ou recriação da logo.
-- **Candidatos:** a line art por código `passadico-serra-v2.svg` e o panorama gerado por IA enviado pelo usuário, nenhum deles aprovado. Na vista frontal real, a serra aparece dentro do arco.
+- **Imagem escolhida:** panorama v1, 1672 × 941 px, SHA-256 `084034f1a5fd8750dcf46d434fa4c7c9ef0f397882d23eb10435129cac0fe40f`. Não está aprovado nem registrado. A line art `passadico-serra-v2.svg` fica como alternativa.
+- **Vertical e animação:** por ser horizontal e sem camadas, entra com movimento lateral lento e revelação por máscaras, ainda sem teste.
 
 ### 3. Sistema visual
 
@@ -84,7 +85,7 @@ Licenças não conferidas e imagens não analisadas nesta etapa. Abrir a página
 | Símbolo e versões | Pendente | SVG | Fornecimento pela marca, se for usado |
 | Família tipográfica | Pendente | Arquivos e pesos | Licença para vídeo |
 | Pedra e diamante | A criar | Vetor em camadas | Cessão de direitos e aprovação da marca |
-| Line art de fechamento | Candidatos em estudo | Vetor em camadas, se possível | Validação de fidelidade, aprovação da marca, identificação de IA e registro (ADR-0010) |
+| Line art de fechamento | Panorama escolhido, não aprovado | WebP 1672 × 941 px; versão maior desejável | Validação de fidelidade, aprovação da marca, identificação de IA e registro (ADR-0010) |
 | Rede, nós e eventuais ondas | A criar ou fornecer | Vetor | Origem, licença e aprovação |
 | Safe area 9:16 e tokens de motion | Pendente | Medidas documentadas | Aprovação sobre hero frames |
 | Trilha e efeitos | Pendente | Áudio | Licença para o canal |
@@ -106,8 +107,8 @@ Todo arquivo aprovado deve informar: autor, origem, licença ou cessão, titular
 
 1. O diamante como metáfora é aceitável, dada a história de garimpo, exploração e escravidão?
 2. O que deve ser evitado na fala e na imagem?
-3. O Passadiço da Glória é um bom símbolo de conexão? Resultados de busca não oficiais o associam a um antigo orfanato e escola para meninas, e a passarela a uma forma de isolar as internas. Essa leitura não foi verificada e precisa ser confirmada em fonte de referência.
-4. Se não for, qual imagem representa melhor a cidade?
+
+Decisão do usuário em 2026-11-05: a imagem final só precisa ser uma paisagem que remeta a Diamantina. O sentido simbólico e a história do Passadiço da Glória não serão investigados nem bloqueiam a peça. A conferência da fidelidade do desenho continua valendo.
 
 ### Responsável pelo conteúdo
 

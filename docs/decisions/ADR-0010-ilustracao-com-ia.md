@@ -13,7 +13,7 @@ O vídeo do Inova Explica sobre startups precisa de ilustrações sem pessoas: p
 | Estudo | Como foi feito | Situação |
 |---|---|---|
 | `passadico-serra-v2.svg`, SHA-256 `74399923aa9fa01ab721eba6b46d2586453afb33e78741d99c49e520300798d0` | Código escrito pelo Claude no Claude Code, sem imagem de entrada e sem serviço externo | Estudo interno, fora do Git |
-| Panorama de Diamantina enviado pelo usuário em 2026-11-05 | Gerado por IA; ferramenta, prompt e imagens de entrada não informados | Referência de estilo |
+| Panorama de Diamantina enviado pelo usuário em 2026-11-05, SHA-256 `084034f1a5fd8750dcf46d434fa4c7c9ef0f397882d23eb10435129cac0fe40f` | Gerado por IA; ferramenta, prompt e imagens de entrada não informados | Escolhido pelo usuário para o fechamento; candidato, não aprovado |
 
 As regras atuais não dão uma resposta única:
 
@@ -107,7 +107,7 @@ Positivas: regra clara, execução local e sem novo serviço, arquivo reproduzí
 
 Negativas: a Classe A entrega menos riqueza visual do que um ilustrador ou um gerador de imagem, especialmente em vegetação. As condições acrescentam revisão humana, e a dúvida jurídica pode manter os estudos internos. A identificação pode afetar a recepção do público.
 
-Esta ADR não decide se o Passadiço da Glória é um símbolo adequado. Essa pergunta segue aberta no briefing e precisa de resposta antes de qualquer uso dele.
+O usuário decidiu em 2026-11-05 que a imagem final só precisa ser uma paisagem que remeta a Diamantina. O sentido simbólico do Passadiço da Glória não bloqueia a peça, e a conferência de fidelidade continua valendo.
 
 ## O que muda com a aceitação
 

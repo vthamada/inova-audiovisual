@@ -1,10 +1,11 @@
-# Avaliação de skills e motores de vídeo para Codex
+# Avaliação de skills e motores de vídeo para Codex e Claude Code
 
 - Data da avaliação: 2026-07-30
 - Escopo: pipeline audiovisual local-first do Inova Diamantina
 - Plataforma prioritária: Windows 11, PowerShell, Python 3.12 e Node 24 LTS
 - Política de rede: `deny_by_default`
 - Resultado: **HyperFrames é o único motor principal recomendado para composição e motion**
+- Atualização em 2026-11-04: Claude Code configurado com `CLAUDE.md` e espelhos das seis skills do projeto; `.agents/skills` permanece como fonte canônica.
 
 ## Resumo executivo
 
@@ -230,6 +231,17 @@ Cada skill é pequena, tem frontmatter `name`/`description`, declara entradas, s
 ações proibidas e critérios de conclusão. Elas foram criadas em 2026-07-30 sem scripts
 duplicados: os workflows chamam os CLIs e contratos do repositório em vez de
 reimplementar regras.
+
+### Compatibilidade com Claude Code
+
+Claude Code carrega skills do projeto em `.claude/skills/<nome>/SKILL.md`. Para manter
+as skills portáveis entre agentes, `.agents/skills` continua sendo a fonte canônica e
+`.claude/skills` contém espelhos de compatibilidade. Ao alterar uma skill, mantenha os
+dois arquivos sincronizados; as adaptações Claude-specific limitam-se à invocação de
+skills e à ausência presumida de skills upstream que só existam em outra ferramenta.
+`CLAUDE.md` importa `AGENTS.md`, e `.claude/rules/audiovisual-governance.md` reforça os
+gates quando Claude trabalha nos arquivos do pipeline. Nenhuma permissão automática,
+integração externa, provider ou motor adicional foi habilitado.
 
 ## Fontes oficiais consultadas
 

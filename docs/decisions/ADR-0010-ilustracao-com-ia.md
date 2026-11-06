@@ -1,6 +1,6 @@
 # ADR-0010 — Ilustração institucional criada com IA
 
-- Status: Aceito, com a emenda de 2026-11-05, que prevalece sobre o restante do documento
+- Status: Aceito, com duas emendas de 2026-11-05. A emenda 2 prevalece sobre a primeira e sobre o restante do documento
 - Data: 2026-11-05
 - Decisores: equipe Inova Diamantina
 - Aprovação: usuário, 2026-11-05
@@ -41,6 +41,29 @@ Ao avaliar a proposta, o usuário declarou: "Eu permito tudo, deixe isso registr
 - o gate do `DESIGN.md`, `approval.json` e a publicação por ação humana.
 
 Mudar qualquer item desta lista exige decisão específica. Esta emenda não aprova nenhum arquivo e não registra nada em `assets/registry.yaml`.
+
+## Emenda 2 de 2026-11-05: pessoas fictícias e geração pelo Codex
+
+O usuário declarou: "vamos criar qualquer tipo de imagem e ilustração, seja de pessoas ou objetos", e indicou o chat do Codex do projeto como responsável por gerar as imagens que o Claude pedir. Esta emenda prevalece sobre a primeira emenda e sobre o restante do documento no que tratar.
+
+**O que fica permitido:**
+
+1. **Pessoas fictícias:** imagem ou ilustração de pessoa inventada, em qualquer estilo, pode virar asset.
+2. **Pedido por arquivo:** o Claude escreve pedidos de imagem em `workspace/imagens-ia/pedidos/`, e o Codex lê, gera e salva o resultado em `workspace/imagens-ia/entregas/`. É o serviço nomeado que a primeira emenda exigia.
+3. **Classe B em peça:** imagem gerada pelo Codex vale como Classe B e pode virar asset nas condições abaixo.
+
+**Limites que continuam valendo:**
+
+- **Pessoa real:** não gerar, imitar nem completar pessoa real ou identificável, nem usar foto de pessoa como entrada. A regra protege o direito de imagem e evita deepfake, e vale para figuras públicas.
+- **Registro falso:** pessoa gerada não substitui foto de evento, reunião, visita, depoimento ou bastidor do Inova. Ela não pode aparecer como integrante, parceira ou beneficiária real.
+- **Menores:** não gerar crianças nem adolescentes, em linha com o bloqueio de material com menores.
+- **Logo e artista:** não recriar a logo nem imitar o estilo de artista identificado.
+- **O que vai ao Codex:** o pedido contém só a descrição da imagem e o texto aprovado do roteiro, sem dado pessoal, segredo, mídia real, frame, transcrição ou referência baixada. Isso também vale para o que o Codex enviar ao seu gerador.
+- **Rastreabilidade:** o Codex registra, para cada imagem, ferramenta, modelo, data, prompt final e hash. Sem esse registro, a imagem continua sendo só referência.
+- **Identificação:** a peça publicada informa que há imagens criadas com IA.
+- **Registro e aprovação:** a imagem só entra no render depois do registro em `assets/registry.yaml` e da aprovação do usuário na peça.
+
+Esta emenda não aprova nenhuma imagem e não muda o gate de render nem a publicação por ação humana.
 
 ## Decisão proposta
 

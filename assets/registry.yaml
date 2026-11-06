@@ -1,16 +1,47 @@
 schema_version: "1.0"
 assets:
-  - asset_id: brand.logo-horizontal-ecossistema
-    version: "1.0.0"
-    path: assets/brand/inova-diamantina-logo-horizontal-ecossistema.png
-    sha256: 4bf0152f36efca1d1f91677f238dd4170e4f75cb010ea117853da109e714a962
-    origin: "Arquivo fornecido pelo usuário na tarefa Codex em 2026-07-29."
-    license: "Uso institucional autorizado explicitamente pelo usuário em 2026-07-29."
-    approved_by: "Usuário responsável na tarefa Codex"
-    approved_at: "2026-07-29T18:43:08.7626915Z"
+  - asset_id: brand.logo-horizontal
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo.png
+    sha256: d2641e3fca7a9791311ba59f77eb07aea3b5fb1cbf26fd484df12e269345a478
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06 como logo correto, em substituição a brand.logo-horizontal-ecossistema."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
     expires_at: null
     credit: null
     restrictions:
-      - "Usar a assinatura Ecossistema de Inovação na comunicação institucional permanente."
-      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca."
+      - "Versão para fundo claro: PNG 2172 x 724, RGBA, com margem transparente; área útil 372–1793 x 165–610 px."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
+      - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."
+  - asset_id: brand.logo-horizontal-clara
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo Clara.png
+    sha256: 6d62450d9e2d47c51544939c73b4889841aab6ead08f505cf5484af89fec6b30
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06, variante para fundo escuro."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Versão para fundo escuro: palavra Inova em branco. PNG 2172 x 724 em paleta com transparência; não usar sobre fundo claro."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
+      - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."
+  - asset_id: brand.logo-horizontal-1080
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo Transparente.png
+    sha256: bc38cbc2ea5a3f46a12dc4c7f9c7bcf43d3db93c6b976ada22898da42dbd1aa6
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06, versão menor para fundo claro."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Versão para fundo claro em resolução menor: PNG 1080 x 360, RGBA. Preferir brand.logo-horizontal quando o logo ocupar mais de 500 px de largura."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
       - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."

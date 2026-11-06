@@ -42,7 +42,7 @@ Se qualquer item estiver pendente, parar antes de criar arquivo de composição 
 - preservar proporção, cor, tipografia e disposição do logo registrado;
 - obter dimensões, FPS e duração dos contratos do canal e do edit-plan;
 - usar referências visuais somente como direção, nunca como asset final;
-- não gerar pessoas por IA nem substituir registro de direito de imagem.
+- não gerar pessoa real ou identificável por IA nem substituir registro de direito de imagem; pessoa fictícia segue a emenda 2 da ADR-0010.
 
 ## Criar de forma determinística
 

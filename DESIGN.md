@@ -161,6 +161,7 @@ Tempos, distâncias, easings e intensidade ainda não são tokens oficiais. Até
 - Foto real é protagonista, com gradiente inferior apenas quando necessário à leitura.
 - Categoria pode entrar em cápsula; título e apoio devem ser curtos.
 - IA pode apoiar fundos abstratos, tecnologia e ilustração conceitual sem pessoas identificáveis, desde que o uso seja aprovado.
+- Pela emenda 2 da ADR-0010, pessoas fictícias geradas por IA podem ilustrar explicações, mas nunca substituem registro real do Inova.
 - Nunca recriar a logo por IA.
 
 ## O que não fazer

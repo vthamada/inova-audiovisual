@@ -39,10 +39,10 @@ Se qualquer item estiver pendente, parar antes de criar arquivo de composição 
 
 - usar "Inova Diamantina — Ecossistema de Inovação" como assinatura institucional permanente;
 - usar "Pacto pela Inovação" somente em conteúdo retrospectivo ou documental sobre o evento encerrado;
-- preservar proporção, cor, tipografia e disposição do logo registrado;
+- usar o logo registrado como base; animar, montar em partículas, extrudar ou estilizar só por decisão do usuário (emenda 3 da ADR-0010);
 - obter dimensões, FPS e duração dos contratos do canal e do edit-plan;
 - usar referências visuais somente como direção, nunca como asset final;
-- não gerar pessoa real ou identificável por IA nem substituir registro de direito de imagem; pessoa fictícia segue a emenda 2 da ADR-0010.
+- não gerar pessoa real ou identificável por IA sem autorização escrita dela; pessoa fictícia e mídia gerada por IA ou 3D seguem a emenda 3 da ADR-0010.
 
 ## Criar de forma determinística
 

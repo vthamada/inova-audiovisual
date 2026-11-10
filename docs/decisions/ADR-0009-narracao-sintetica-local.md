@@ -1,7 +1,7 @@
 # ADR-0009 — Narração institucional com voz sintética local
 
-- Status: Aceito; ElevenLabs adotada para narração, condicionada aos requisitos da emenda de adoção
-- Data: 2026-11-04; emendas em 2026-11-05
+- Status: Aceito; ElevenLabs adotada para narração. A emenda de 2026-11-06 simplifica os requisitos, e a de 2026-11-10 libera as outras funções criativas
+- Data: 2026-11-04; emendas em 2026-11-05, 2026-11-06 e 2026-11-10
 - Decisores: equipe Inova Diamantina
 - Aprovação: usuário, 2026-11-04
 - Relacionados: ADR-0001, ADR-0004, ADR-0005 e `docs/architecture/security-and-governance.md`
@@ -11,6 +11,29 @@
 O vídeo do Inova Explica sobre startups não depende de imagem de pessoas e terá narração. O escopo
 do MVP excluía TTS e mídia sintética, e a política proibia fala sintética. O usuário decidiu usar voz
 sintética e limitar a escolha a vozes executadas localmente.
+
+## Emenda de 2026-11-10 — outras funções criativas
+
+Pela emenda 3 da ADR-0010, o Claude pode usar, a pedido do usuário, as funções criativas do conector ElevenLabs além da fala: imagem, edição de imagem, vídeo, música e efeitos sonoros. Também pode criar voz nova por descrição (voice design), sem base em pessoa real. Continua proibido clonar ou imitar a voz de pessoa real sem autorização escrita dela, e enviar dado pessoal, segredo ou mídia real com pessoas. A transcrição e os agentes de conversa do conector seguem fora, porque não servem para criar peças.
+
+## Emenda de 2026-11-06 — requisitos simplificados
+
+O usuário pediu para tirar os impedimentos à publicação. Esta emenda prevalece sobre a emenda de adoção, que segue abaixo.
+
+**Declarado pelo usuário em 2026-11-06, para a conta que gera as narrações:**
+
+1. a conta está em plano pago;
+2. o uso de conteúdo para treinamento está desligado.
+
+Essas declarações valem para as narrações seguintes enquanto o usuário não informar mudança. Não precisam ser repetidas a cada peça.
+
+**O que deixa de ser impedimento:**
+
+- **Condições de uso da voz:** deixam de ser verificadas antes de publicar. O usuário assume que a voz da biblioteca pode ser usada nas peças do Inova. A conferência fica a critério dele.
+- **Texto de identificação:** deixa de ser pendência, porque passa a ser este texto padrão, aplicado pelo agente na legenda de toda peça com narração sintética: "Narração com voz sintética." Quando houver imagens criadas com IA, acrescenta-se: "Ilustrações criadas com IA."
+- **Roteiro aprovado:** basta a aprovação do usuário, que é o aprovador único das peças do Inova Explica.
+
+**O que continua valendo:** enviar só texto aprovado, sem dado pessoal; usar só voz pronta, sem clonar nem criar voz; gerar só a pedido do usuário; registrar serviço, data, voz, modelo e hashes; levar o áudio ao `approval.json`; publicar só por ação humana.
 
 ## Emenda de 2026-11-05 — adoção da ElevenLabs
 

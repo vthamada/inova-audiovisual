@@ -160,16 +160,14 @@ Tempos, distâncias, easings e intensidade ainda não são tokens oficiais. Até
 - Não gerar nem substituir pessoas reais por IA.
 - Foto real é protagonista, com gradiente inferior apenas quando necessário à leitura.
 - Categoria pode entrar em cápsula; título e apoio devem ser curtos.
-- IA pode apoiar fundos abstratos, tecnologia e ilustração conceitual sem pessoas identificáveis, desde que o uso seja aprovado.
-- Pela emenda 2 da ADR-0010, pessoas fictícias geradas por IA podem ilustrar explicações, mas nunca substituem registro real do Inova.
-- Nunca recriar a logo por IA.
+- Pela emenda 3 da ADR-0010, IA e 3D podem criar qualquer imagem, vídeo, pessoa fictícia ou elemento, e a logo pode ser animada, montada em partículas, extrudada ou estilizada por decisão do usuário.
+- Pessoa fictícia nunca substitui registro real do Inova.
 
 ## O que não fazer
 
 - usar screenshot, página do guia ou imagem de referência como asset final;
-- redesenhar, vetorizar automaticamente ou completar a logo por IA;
 - usar `Pacto pela Inovação` como assinatura institucional permanente, em agenda corrente ou fora do contexto histórico do evento;
-- usar estética gamer, neon excessivo, glitch, 3D genérico ou efeitos chamativos sem função;
+- usar efeito chamativo sem função na história;
 - poluir a peça com muitos ícones, texturas, gradientes ou mensagens;
 - usar verde e turquesa em texto sem contraste suficiente;
 - deixar fundos, line art ou ondas competir com o conteúdo;

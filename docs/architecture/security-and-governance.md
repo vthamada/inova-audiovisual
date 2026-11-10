@@ -80,8 +80,8 @@ Qualquer alteração invalida a aprovação. O MVP não terá bypass. Uma futura
 - nomes, cargos, datas e instituições são fatos pendentes até confirmação;
 - proibir clonagem de voz, modificação de rosto e fala sintética atribuída a pessoa real;
 - pela ADR-0009 e sua emenda de adoção, permitir narração institucional com voz sintética em motor local ou na ElevenLabs, enviando só roteiro aprovado sem dado pessoal, sem creditar pessoa como narradora e cumprindo os requisitos de plano, treinamento, condições da voz e identificação;
-- pela ADR-0010 e sua emenda, permitir ilustração sem pessoas criada com IA, por código local ou imagem fornecida pelo usuário, com conferência de patrimônio, aprovação da marca, identificação e registro. O usuário assumiu o risco de seguir sem parecer jurídico prévio;
-- conteúdo gerado por IA, quando permitido, deverá ser identificado e não poderá representar pessoa real.
+- pela emenda 3 da ADR-0010, permitir criação livre com IA e 3D (imagem, vídeo, música, efeitos, pessoas fictícias, logo animada), pelo Codex e pelas funções criativas da ElevenLabs. O usuário assumiu o risco jurídico;
+- conteúdo gerado por IA deverá ser identificado e não poderá representar pessoa real sem autorização escrita dela.
 
 ### Assets
 
@@ -96,7 +96,7 @@ Qualquer alteração invalida a aprovação. O MVP não terá bypass. Uma futura
 - aprovador e data;
 - restrições de transformação.
 
-Asset sem registro não entra em render institucional. Logos nunca são recriados por IA. `DESIGN.md` é gate para composição HyperFrames.
+Asset sem registro não entra em render institucional. A logo pode ser animada ou estilizada por decisão do usuário (emenda 3 da ADR-0010). `DESIGN.md` é gate para composição HyperFrames.
 
 ## Supply chain
 
@@ -118,7 +118,7 @@ Antes de processar material real:
 - desabilitar telemetria do HyperFrames;
 - verificar telemetria de outras ferramentas;
 - documentar qualquer dado técnico ainda enviado;
-- não usar TTS, MusicGen, HeyGen ou serviços equivalentes no MVP, exceto a narração autorizada pela ADR-0009 e sua emenda de adoção;
+- não usar serviços de avatar ou clonagem de pessoa real (como HeyGen); a geração criativa segue a ADR-0009 e a emenda 3 da ADR-0010;
 - não manter preview público ou servidor de preview acessível fora de `localhost`.
 
 ## Retenção, backup e descarte

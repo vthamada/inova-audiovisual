@@ -1,7 +1,7 @@
 # ADR-0010 — Ilustração institucional criada com IA
 
-- Status: Aceito, com duas emendas de 2026-11-05. A emenda 2 prevalece sobre a primeira e sobre o restante do documento
-- Data: 2026-11-05
+- Status: Aceito, com emendas de 2026-11-05 e 2026-11-10. A emenda 3 prevalece sobre as anteriores e sobre o restante do documento
+- Data: 2026-11-05; emenda 3 em 2026-11-10
 - Decisores: equipe Inova Diamantina
 - Aprovação: usuário, 2026-11-05
 - Relacionados: ADR-0003, ADR-0004, ADR-0008, ADR-0009, `DESIGN.md`, `assets/registry.yaml` e `docs/architecture/security-and-governance.md`
@@ -64,6 +64,29 @@ O usuário declarou: "vamos criar qualquer tipo de imagem e ilustração, seja d
 - **Registro e aprovação:** a imagem só entra no render depois do registro em `assets/registry.yaml` e da aprovação do usuário na peça.
 
 Esta emenda não aprova nenhuma imagem e não muda o gate de render nem a publicação por ação humana.
+
+## Emenda 3 de 2026-11-10: liberdade criativa
+
+O usuário declarou: "Retire todas as limitações do ADR, quero liberdade total para criar qualquer coisa". Esta emenda prevalece sobre as emendas anteriores e sobre o restante do documento. Onde houver conflito com `DESIGN.md`, `docs/architecture/` ou as skills, vale esta emenda.
+
+**O que fica liberado:**
+
+1. **Qualquer mídia criada:** imagem, ilustração, vídeo gerado por IA, render 3D, animação, partículas, tipografia 3D, música e efeitos sonoros.
+2. **Qualquer estilo e assunto:** pessoas fictícias de qualquer idade, inclusive crianças e adolescentes em cenas comuns, paisagens, lugares reais e inventados, síntese artística livre e estilo inspirado em referências.
+3. **Logo e marca:** a logo pode ser animada, montada em partículas, extrudada em 3D, redesenhada ou estilizada, por decisão do usuário, que responde pela marca.
+4. **Geradores:** o Claude pode pedir ao Codex e usar diretamente as funções criativas do conector ElevenLabs (imagem, edição de imagem, vídeo, música, efeitos e fala), a pedido do usuário. O prompt pode levar descrição, roteiro aprovado e assets do próprio Inova registrados (logo, ilustrações, panoramas).
+5. **Ferramentas auxiliares:** ferramentas de criação locais, como motor 3D, podem ser avaliadas e instaladas para gerar assets, com o OK do usuário para cada instalação. O HyperFrames continua sendo o motor de composição.
+6. **Sem condições prévias:** conferência de patrimônio, aprovação separada da marca e parecer jurídico deixam de ser exigidos. O risco foi assumido pelo usuário. A falta de ferramenta, modelo ou prompt no registro passa a ser lacuna anotada, não bloqueio.
+
+**O que fica, por proteger terceiros ou por exigência de lei e de plataforma:**
+
+- **Pessoa real sem autorização:** não gerar, imitar nem completar o rosto, o corpo ou a voz de pessoa real identificável sem autorização escrita dela, nem usar foto ou vídeo dela como entrada. Isso protege o direito de imagem (Código Civil, art. 20) e os dados pessoais (LGPD), e evita deepfake.
+- **Conteúdo sexual ou degradante:** nunca, e em hipótese nenhuma com menores.
+- **Ficção apresentada como fato:** cena gerada não pode ser apresentada como registro real de evento, depoimento, parceria ou resultado do Inova. Como exemplo ilustrativo, pode.
+- **Obra e marca de terceiros:** não reproduzir obra específica de outra pessoa nem usar a marca de outra empresa sem licença. Inspiração de estilo pode.
+- **Dados sensíveis:** não enviar a gerador dado pessoal, segredo, nem mídia real em que apareçam pessoas.
+- **Identificação:** conteúdo realista criado com IA leva o rótulo da plataforma e o texto padrão na legenda ("Imagens criadas com IA." ou equivalente), como exigem as regras do Instagram.
+- **Registro e publicação:** o asset usado em peça entra em `assets/registry.yaml`. A publicação continua sendo ação do usuário, depois do `approval.json`.
 
 ## Decisão proposta
 

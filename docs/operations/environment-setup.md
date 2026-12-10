@@ -20,6 +20,7 @@ py -3.12 -m venv .venv
 ```
 
 O `.venv` não entra no Git. Não instale dependências do projeto no Python global.
+Neste host, o CPython 3.12.10 veio do pacote `python` da Python Software Foundation no NuGet, variante documentada para cenários de CI. O SHA-512 foi conferido com o catálogo NuGet antes da extração em `.tools`.
 
 ## Node e HyperFrames
 
@@ -36,7 +37,7 @@ Antes de material real, desabilite a telemetria do HyperFrames e confirme com o 
 
 ## FFmpeg
 
-O host possui duas builds. `config/pipeline.yaml` deverá apontar para a build aprovada quando essa decisão for concluída. O `doctor` registra o executável resolvido e a versão.
+O projeto usa FFmpeg/FFprobe 9.0.2 Essentials Build para Windows x64, em `.tools/ffmpeg-9.0.2-essentials_build/bin`. A build é fornecida por Gyan.dev, linkada pela página de downloads do FFmpeg, e o ZIP foi validado pelo SHA-256 publicado: `60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba`. O pacote está licenciado como GPLv3 e inclui `libx264`; preserve os avisos de licença e distribua os avisos correspondentes se o binário for redistribuído. `config/pipeline.yaml` fixa caminho e prefixos esperados; o `doctor` registra o executável resolvido e a versão.
 
 Smoke tests sintéticos não autorizam uso com acervo real. A Fase 2 definirá fixtures e critérios de codecs.
 

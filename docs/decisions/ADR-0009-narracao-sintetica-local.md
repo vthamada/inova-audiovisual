@@ -12,6 +12,21 @@ O vídeo do Inova Explica sobre startups não depende de imagem de pessoas e ter
 do MVP excluía TTS e mídia sintética, e a política proibia fala sintética. O usuário decidiu usar voz
 sintética e limitar a escolha a vozes executadas localmente.
 
+## Emenda de 2026-11-24 — teste local com OmniVoice
+
+O usuário autorizou em chat ("Pode usar o omnivoice com minha autorização") o uso do OmniVoice como motor local, alternativo à ElevenLabs. O motivo é a pendência sobre o plano da ElevenLabs.
+
+- **Instalação:** fora do repositório, em `C:\Users\vtham\inova-audiovisual-estudos\omnivoice\`, num venv próprio com Python 3.12. Versões: `omnivoice==0.2.1`, `torch==2.8.0+cu128` e `transformers==5.24.0`, com lock em `requirements-lock.txt`. O modelo é `k2-fsa/OmniVoice`, fixado na revisão `3fc979d1cd72492cd679c5ac2611e0d7ac047ba1`, com cache local em `hf/`. A geração roda offline na GPU. O download do modelo foi a única conexão.
+- **Licenças:** o código é Apache-2.0. Os pesos do modelo são **CC-BY-NC**: uso não comercial e com atribuição. O tokenizer de áudio que vem junto segue a Boson Higgs Audio 2 Community License. A autorização do usuário cobre instalar e testar. **Usar a voz numa peça publicada exige que o usuário registre por escrito que o uso do Inova é não comercial** e incluir a atribuição exigida. Até lá, as amostras são só estudo.
+- **Uso permitido:** só o desenho de voz (`instruct`) e a voz automática. A clonagem continua proibida para vozes reais e não deve usar áudio da ElevenLabs como referência.
+- **Teste:** 5 amostras com o texto narrado do vídeo 01, todas com a semente `20261124`: feminina adulta, feminina jovem, masculina adulta, masculina jovem e automática. Ficam em `amostras-video01/`, com `registro.json` e `SHA256SUMS.txt`. A pasta `escuta/` tem as versões normalizadas a −16 LUFS, junto com a narração da ElevenLabs como referência. Cada amostra tem cerca de 49 s, contra 63 s da ElevenLabs: o ritmo é mais rápido e pode ser ajustado com `speed`. Nenhuma tem silêncio acima de 1,2 s. Cada uma levou cerca de 10 min na RTX 3050 de 4 GB.
+- **Evidência:** smoke test técnico de duração, loudness e silêncio. A inteligibilidade e a pronúncia ainda dependem da escuta do usuário. Não houve checagem por transcrição, porque o modelo Whisper do pipeline não está baixado.
+- **Resultado da escuta (2026-11-25):** o usuário avaliou as 5 amostras: "Todas são vozes muito boas e que podemos usar". O OmniVoice passa a ser um motor aceito para narração, ao lado da ElevenLabs, e a escolha da voz fica para cada peça. Ficou pendente, para qualquer peça publicada, a declaração escrita do usuário de que o uso do Inova é não comercial, além da atribuição exigida pela CC-BY.
+- **Declaração de uso não comercial (2026-11-25):** o usuário declarou em chat: "Sim, não comercial". O uso do Inova Diamantina fica registrado como não comercial para os fins da licença CC-BY-NC dos pesos. A declaração é do usuário, não é parecer jurídico. Se o uso mudar (patrocínio, venda, conteúdo pago), a voz do OmniVoice deixa de valer para as peças novas.
+- **Créditos obrigatórios em peça publicada com OmniVoice:** além do texto padrão "Narração com voz sintética.", a descrição da publicação, ou a página de créditos do canal, deve trazer:
+  - `Voz sintética gerada com OmniVoice (k2-fsa), modelo sob licença CC BY-NC.`
+  - A frase exigida pela licença do tokenizer, já que o modelo o usa: `Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.` Essa licença exige uma licença ampliada acima de 100 mil usuários ativos por ano do produto ou serviço, o que não se aplica a vídeos publicados em canal.
+
 ## Emenda de 2026-11-10 — outras funções criativas
 
 Pela emenda 3 da ADR-0010, o Claude pode usar, a pedido do usuário, as funções criativas do conector ElevenLabs além da fala: imagem, edição de imagem, vídeo, música e efeitos sonoros. Também pode criar voz nova por descrição (voice design), sem base em pessoa real. Continua proibido clonar ou imitar a voz de pessoa real sem autorização escrita dela, e enviar dado pessoal, segredo ou mídia real com pessoas. A transcrição e os agentes de conversa do conector seguem fora, porque não servem para criar peças.

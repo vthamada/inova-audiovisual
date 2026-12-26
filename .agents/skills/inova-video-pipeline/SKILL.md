@@ -35,11 +35,11 @@ Volte à etapa certa quando o usuário pedir mudança: voz ruim volta à 5, text
 ## Toolchain (Git Bash)
 
 ```bash
-R="/c/Users/vtham/OneDrive/Área de Trabalho/GitHub/inova-audiovisual"   # sempre entre aspas: o caminho tem espaço
+R="/c/Users/vtham/Desktop/GitHub/inova-audiovisual"   # raiz do repositório; confira se a pasta mudou
 N="$R/.tools/node-v24.18.0-win-x64/node.exe"
 HF="$R/node_modules/hyperframes/dist/cli.js"
 FF="$R/.tools/ffmpeg-9.0.2-essentials_build/bin"                        # FFmpeg fixado em config/pipeline.yaml
-PY="C:/Users/vtham/inova-audiovisual-estudos/omnivoice/.venv/Scripts/python.exe"   # numpy, scipy, PIL, soundfile
+PY="C:/Users/vtham/AppData/Local/Programs/Python/Python312/python.exe"   # numpy, scipy, PIL; soundfile só no ambiente do OmniVoice, se reinstalado
 export PATH="$R/.tools/node-v24.18.0-win-x64:$FF:$PATH"
 export HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1 HYPERFRAMES_NO_UPDATE_CHECK=1 HYPERFRAMES_NO_AUTO_INSTALL=1
 unset GEMINI_API_KEY

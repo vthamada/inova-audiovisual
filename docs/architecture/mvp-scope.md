@@ -54,10 +54,8 @@ Entrevista com entrevistador fora de quadro pode ser aceita se não exigir diari
 - diarização como requisito;
 - B-roll automático;
 - busca na internet;
-- mídia sintética;
 - clonagem de voz;
-- TTS;
-- MusicGen;
+- TTS fora dos limites da ADR-0009;
 - remoção complexa de fundo;
 - face tracking avançado;
 - máscaras quadro a quadro;

@@ -1,16 +1,461 @@
 schema_version: "1.0"
 assets:
-  - asset_id: brand.logo-horizontal-ecossistema
-    version: "1.0.0"
-    path: assets/brand/inova-diamantina-logo-horizontal-ecossistema.png
-    sha256: 4bf0152f36efca1d1f91677f238dd4170e4f75cb010ea117853da109e714a962
-    origin: "Arquivo fornecido pelo usuário na tarefa Codex em 2026-07-29."
-    license: "Uso institucional autorizado explicitamente pelo usuário em 2026-07-29."
-    approved_by: "Usuário responsável na tarefa Codex"
-    approved_at: "2026-07-29T18:43:08.7626915Z"
+  - asset_id: brand.logo-horizontal
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo.png
+    sha256: d2641e3fca7a9791311ba59f77eb07aea3b5fb1cbf26fd484df12e269345a478
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06 como logo correto, em substituição a brand.logo-horizontal-ecossistema."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
     expires_at: null
     credit: null
     restrictions:
-      - "Usar a assinatura Ecossistema de Inovação na comunicação institucional permanente."
-      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca."
+      - "Versão para fundo claro: PNG 2172 x 724, RGBA, com margem transparente; área útil 372–1793 x 165–610 px."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
       - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."
+  - asset_id: brand.logo-horizontal-clara
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo Clara.png
+    sha256: 6d62450d9e2d47c51544939c73b4889841aab6ead08f505cf5484af89fec6b30
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06, variante para fundo escuro."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Versão para fundo escuro: palavra Inova em branco. PNG 2172 x 724 em paleta com transparência; não usar sobre fundo claro."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
+      - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."
+  - asset_id: brand.logo-horizontal-1080
+    version: "2.0.0"
+    path: assets/brand/Inova Diamantina Logo Transparente.png
+    sha256: bc38cbc2ea5a3f46a12dc4c7f9c7bcf43d3db93c6b976ada22898da42dbd1aa6
+    origin: "Arquivo fornecido pelo usuário em 2026-11-06, versão menor para fundo claro."
+    license: "Uso institucional autorizado pelo usuário em 2026-11-06, que forneceu o arquivo para os vídeos do projeto."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Versão para fundo claro em resolução menor: PNG 1080 x 360, RGBA. Preferir brand.logo-horizontal quando o logo ocupar mais de 500 px de largura."
+      - "Não alterar proporções, cores, tipografia ou disposição dos elementos da marca. Recortar só a margem transparente."
+      - "O arquivo não traz a assinatura Ecossistema de Inovação. Se ela continua obrigatória na comunicação institucional é decisão pendente da marca; não recriá-la sobre o logo."
+      - "Pacto pela Inovação identifica um evento encerrado e não é assinatura institucional."
+  - asset_id: illus.inova-explica-startups-01.003-01-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-01-b.png"
+    sha256: 47988408241e0e205f471dfd527b9bbd1b319c6af564da431b55a4579de3671d
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-01-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-02-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-02-b.png"
+    sha256: d40b084da1129cb802d40dd6bfccfda7fd2fd4d8010953a1b3710d1a2ec5dfc7
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-02-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-04-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-04-a.png"
+    sha256: 3b31ec90a4df484d293c6dcb7e586c254c05535317b57f6a118485a64a461163
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-04-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-05-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-05-b.png"
+    sha256: c4b7eacd4fb792ebc4e76412f54701e58104501eb72683316e20145ee335e739
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-05-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-06-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-06-a.png"
+    sha256: 7654b9c3e8fcefc17f83fb349f457637866454a1f8457eecfa92192340e616b0
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-06-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-07-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-07-b.png"
+    sha256: 25f94064463a966593297b813b626cb1c57e2ac56b75880d03f66915cd1037ac
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-07-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-08-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-08-a.png"
+    sha256: 248953d31dcfc763abff41515afa051fc3a67d73a742c66d2c6b9f43c33c3c99
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-08-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-09-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-09-a.png"
+    sha256: 291564c560a6c65d270e6b05e52a1c7eba87a8fe7b976bba40336c06d214d462
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-09-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-10-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-10-a.png"
+    sha256: 99423638cf1ad8ec7026394882908c57faa8c1c752eb80564e0633597fee5085
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-10-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-11-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-11-a.png"
+    sha256: 5398fff161e080adb52676bb880d23388f53d4fbd55d9cbaaa8a19e467805bf2
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-11-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-a.png"
+    sha256: 7933fc9128c865c1baab74db31e7a2e3874a2f235a013d4320de7279b64dc30f
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-b.png"
+    sha256: 2088aea2f8053970b2b5708409a42ba6af4dabcaaec5d22e7676c0be45c65ec1
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-c
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-c.png"
+    sha256: 824ab0bfdf3a46be5a0783d5fac5d200c0b4f4143d83568f1771d7bbf28e813c
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-c.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-d
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-d.png"
+    sha256: c3f99a7c2ae5f80c8cb6fc508b51f4eb1beeb5e31b1906dcbc035b8cc3a96a17
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-d.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-e
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-e.png"
+    sha256: 3caad727b73ba2f12367f439dcae3ea972b4915dba04e78a0191081427890f86
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-e.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-f
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-f.png"
+    sha256: f5c8464bf4542886c1bb288f5b3dcdbff6a62bfad955dbac3bba46bc81417c60
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-f.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-g
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-g.png"
+    sha256: b1f0923808c2aa2e3fc110b4a74865313c6f6bb5ab90034ed52ad921d5e62af0
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-g.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-12-h
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-12-h.png"
+    sha256: 00c52ebf6af98258bf93063fb6d1f513009044d5f060845a4346c4e85da8be87
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-12-h.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-13-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-13-a.png"
+    sha256: 841740a5e35f2ff143af1953d6e251b7fe1836cce66addfd6e0b831c68bdfd75
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-13-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-14-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-14-b.png"
+    sha256: 0ad940f647ee99107ffef1ec7f3ce425412a3acd4e61afeaeb1cedc367fc8263
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-14-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-15-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-15-a.png"
+    sha256: dbb2519c84109bbd74ccf10868baa3af6cbd4a8892f36e15bbd0ce98c33afdee
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-15-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-16-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-16-b.png"
+    sha256: 4a30ecb6a7fd1fc46a07aaf1c23979548d0625d726c15ea744c04d4ac94da709
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-16-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-17-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-17-a.png"
+    sha256: 6b5ed666c21cebbb9be48e726b6b254dd196141eeed1c921372d91be326801fa
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-17-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-18-b
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-18-b.png"
+    sha256: 171b0c62fb2ea0380d3fe03fc44e08391d68939208b2e7c0a52052b9dd840207
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-18-b.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.inova-explica-startups-01.003-19-a
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/ilustracoes/003-19-a.png"
+    sha256: 573457e10cf758297e40f0c80287676ce50dfb740a758336db84043b07900962
+    origin: "Gerada pelo Codex do projeto (ferramenta image_gen integrada; nome e versão do modelo não informados pela ferramenta) no pedido 003, em 2026-11-05. Prompt, data e entradas sintéticas em workspace/imagens-ia/entregas/pedido-003/003-19-a.json."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda 2. Não há autor humano nem cessão de direitos. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Pessoas fictícias: não apresentar como integrante, parceira ou beneficiária real do Inova."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: nome e versão do modelo não informados."
+  - asset_id: illus.panorama-diamantina-v2
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/imagem/panorama-v2.webp"
+    sha256: efa7a5bfd991a8452ac4e90cca305d6bd5493a535c4e4a74b13bb959f2732a77
+    origin: "Imagem gerada por IA e fornecida pelo usuário em 2026-11-05, escolhida para o fechamento. Ferramenta, prompt e imagens de entrada não informados."
+    license: "Imagem criada com IA para uso do Inova Diamantina, nos limites da ADR-0010 e de sua emenda. O risco jurídico foi assumido pelo usuário."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Paisagem que remete a Diamantina: não apresentar como fotografia, documento ou registro histórico."
+      - "Publicação com a identificação: Ilustrações criadas com IA."
+      - "Lacuna aceita pelo usuário em 2026-11-06: ferramenta, prompt e imagens de entrada não informados."
+      - "Exibir sem alterar o desenho; recorte, escala e esfumado só na composição."
+  - asset_id: audio.narracao.inova-explica-startups-01.v3
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/audio/narracao-v3.mp3"
+    sha256: cadec3f7c98702bfe4196b562397ab3a43e73b7b138d19b32c0e6dae5017e208
+    origin: "ElevenLabs, voz pronta m151rjrbWXbBqyq56tly, modelo eleven_v4, gerada pelo Claude a pedido do usuário em 2026-11-06 (flow NIfejOJjRWMOjlYyiaPO, geração 8bgtJWGvYzHGs5lwrAFh), a partir do roteiro v3 aprovado; texto SHA-256 24a09ae9afb85543605057c15ee34a4de1659e26136f874bbb927e5c635dfbac."
+    license: "Narração sintética em conta de plano pago com treinamento desligado, conforme declaração do usuário (ADR-0009, emenda de 2026-11-06). O usuário assume as condições de uso da voz."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Publicação com a identificação: Narração com voz sintética."
+      - "Não creditar pessoa como narradora nem atribuir a fala a alguém."
+  - asset_id: audio.narracao.inova-explica-startups-01.v3-editada
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/audio/voz-editada.wav"
+    sha256: b97155f3b6098f0d264c24cda72bac36b6e3b015d3a2464d60b93664af4f2450
+    origin: "Edição local de audio.narracao.inova-explica-startups-01.v3: pausas longas encurtadas e fala 3% mais rápida (scripts/voz10.mjs do Estudo 10)."
+    license: "Derivada da narração v3, com as mesmas condições."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Publicação com a identificação: Narração com voz sintética."
+      - "Não creditar pessoa como narradora nem atribuir a fala a alguém."
+  - asset_id: audio.trilha.inova-explica-startups-01
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/audio/trilha.wav"
+    sha256: 695739173727baa151f88c678fbc0ec7fc54675990813d11a85d6b343c13d3ac
+    origin: "Composta por código pelo Claude em 2026-11-05 e ajustada em 2026-11-06 (trilha10.mjs do Estudo 10), por síntese, sem amostras e sem serviço externo."
+    license: "Criada para o Inova Diamantina, sem obra de terceiros e sem licença externa a cumprir."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions:
+      - "Mixada sob a narração, com ducking."
+  - asset_id: audio.efeitos.inova-explica-startups-01
+    version: "1.0.0"
+    path: "workspace/publicacao/inova-explica-startups-01/assets/audio/sfx.wav"
+    sha256: abf53e2e959b3f7d6171e18bcefd3169028be8b27ac4a62f6a013a3093caa0d4
+    origin: "Efeitos sintetizados por código pelo Claude em 2026-11-06 (sfx9.mjs), com ruído de semente fixa, sem amostras e sem serviço externo."
+    license: "Criados para o Inova Diamantina, sem obra de terceiros e sem licença externa a cumprir."
+    approved_by: "Usuário responsável no Claude Code"
+    approved_at: "2026-11-06T00:00:00Z"
+    expires_at: null
+    credit: null
+    restrictions: []

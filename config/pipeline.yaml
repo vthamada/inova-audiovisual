@@ -5,16 +5,16 @@ log:
   level: INFO
   format: human
 tools:
-  ffmpeg: C:/ffmpeg/bin/ffmpeg.exe
-  ffprobe: C:/ffmpeg/bin/ffprobe.exe
+  ffmpeg: .tools/ffmpeg-9.0.2-essentials_build/bin/ffmpeg.exe
+  ffprobe: .tools/ffmpeg-9.0.2-essentials_build/bin/ffprobe.exe
   node: .tools/node-v24.18.0-win-x64/node.exe
   npm: .tools/node-v24.18.0-win-x64/npm.cmd
   hyperframes: node_modules/.bin/hyperframes.cmd
 tool_requirements:
   node_prefix: "24."
   hyperframes_version: "0.7.82"
-  ffmpeg_prefix: "ffmpeg version N-123158-gcef2fbfd4b-20260304"
-  ffprobe_prefix: "ffprobe version N-123158-gcef2fbfd4b-20260304"
+  ffmpeg_prefix: "ffmpeg version 9.0.2-essentials_build-www.gyan.dev"
+  ffprobe_prefix: "ffprobe version 9.0.2-essentials_build-www.gyan.dev"
 ingest:
   allowed_extensions:
     - .mp4
